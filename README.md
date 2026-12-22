@@ -1,2 +1,1 @@
-# profile
-Preview build of Sarang's portfolio upgrade
+Preview build of Sarang Batra portfolio upgrade.
