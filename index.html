@@ -1,16 +1,104 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Portfolio preview is building</title>
-<style>body{font-family:system-ui,sans-serif;background:#171717;color:#f4f0e5;display:grid;place-items:center;min-height:100vh;margin:0}main{text-align:center;padding:24px}h1{font-size:28px;margin:0 0 10px}p{color:#b9b3a4;margin:0}</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#131311" />
+  <title>Sarang Batra — IB DP student, AI builder and researcher</title>
+  <meta name="description" content="Sarang Batra is an IB DP Year 1 student in Dresden. He builds AI tools, learns deep learning and publishes sourced research on AI progress." />
+  <meta name="author" content="Sarang Batra" />
+  <link rel="canonical" href="https://sarang-cmd.github.io/profile/" />
+  <meta name="robots" content="noindex" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sarang Batra" />
+  <meta property="og:url" content="https://sarang-cmd.github.io/profile/" />
+  <meta property="og:title" content="Sarang Batra — IB DP student, AI builder and researcher" />
+  <meta property="og:description" content="IB DP Year 1 student in Dresden. I build AI tools, study deep learning and published a sourced audit of the AI 2027 scenario." />
+  <meta property="og:image" content="https://sarang-cmd.github.io/profile/og-image.png" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="315" />
+  <meta property="og:image:alt" content="Sarang Batra. IB DP student in Dresden. Builder, researcher, F1 fan." />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@sarangcmd" />
+  <meta name="twitter:creator" content="@sarangcmd" />
+  <meta name="twitter:title" content="Sarang Batra — IB DP student, AI builder and researcher" />
+  <meta name="twitter:description" content="IB DP Year 1 student in Dresden. I build AI tools, study deep learning and published a sourced audit of the AI 2027 scenario." />
+  <meta name="twitter:image" content="https://sarang-cmd.github.io/profile/og-image.png" />
+  <meta name="twitter:image:alt" content="Sarang Batra. IB DP student in Dresden. Builder, researcher, F1 fan." />
+
+  <!-- Theme is set before first paint so the wrong theme never flashes. Dark is the default. -->
+  <script>
+    (function () {
+      try {
+        var t = null;
+        try { t = localStorage.getItem('sarang-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        var root = document.documentElement;
+        root.dataset.theme = t;
+        root.style.colorScheme = t;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', t === 'light' ? '#f4f0e5' : '#131311');
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    })();
+  </script>
+  <style>
+    html { background: #131311; }
+    html[data-theme="light"] { background: #f4f0e5; }
+  </style>
+
+  <link rel="icon" type="image/svg+xml" href="/profile/favicon.svg" />
+
+  <link rel="preload" as="image" href="/profile/tech-icons/arduino.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/bash.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/blender.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/c.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/claude-ai-icon.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/claudecode-color.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/cpp.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/cs.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/css.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/deepseek-logo-icon.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/dotnet.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/electron.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/figma.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/firebase.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/gcp.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/git.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/google-ai-studio-icon_rounded.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/google-gemini-icon.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/html.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/illustrator.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/js.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/nextjs.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/nodejs.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/ollama-icon_rounded.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/openai-icon_rounded.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/perplexity-ai-icon.png" />
+  <link rel="preload" as="image" href="/profile/tech-icons/photoshop.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/php.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/py.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/pytorch.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/react.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/tailwind.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/tensorflow.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/ts.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/unity.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/vite.svg" />
+  <link rel="preload" as="image" href="/profile/tech-icons/vue.svg" />
+  <script type="module" crossorigin src="/profile/assets/index-DJdsxYPD.js"></script>
+  <link rel="stylesheet" crossorigin href="/profile/assets/index-B_UvYcux.css">
 </head>
 <body>
-<main>
-<h1>Portfolio preview is building.</h1>
-<p>This page will show Sarang's upgraded portfolio once the branch is ready.</p>
-</main>
+  <div id="root"></div>
 </body>
 </html>
